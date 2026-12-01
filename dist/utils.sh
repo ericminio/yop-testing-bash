@@ -26,4 +26,7 @@ function colon {
 function json {
     oneliner | opening | closing  | comma | colon | trim
 }
+function line {
+  head -n $1 | tail -n 1
+}
 
